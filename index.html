@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>한글 게임 플래시카드</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>🇰🇷 한글 게임 플래시카드</h1>
+  
+  <div id="score">Score: 0</div>
+
+  <div class="card" onclick="flipCard()">
+    <div id="card"></div>
+  </div>
+
+  <div class="btn-container">
+    <button onclick="nextCard()">Next</button>
+    <button class="btn-quiz" onclick="quizMode()">Quiz Mode</button>
+    <button onclick="resetGame()">Reset</button>
+  </div>
+
+  <div id="options"></div>
+
+  <script href="script.js" src="script.js"></script>
+</body>
+</html>
